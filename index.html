@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <title>NEXUS AI — Your private AI workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">N</span><span>NEXUS <b>AI</b></span></a>
+      <button id="new-chat" class="new-chat">＋ New conversation</button>
+      <div class="side-label">YOUR WORKSPACE</div>
+      <div class="side-item active">✧ <span>Assistant</span></div>
+      <div class="side-item">⌕ <span>Research</span><em>Soon</em></div>
+      <div class="side-item">▤ <span>Files</span><em>Soon</em></div>
+      <div class="side-bottom"><span class="status-dot"></span> Private workspace</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><span class="mobile-brand">NEXUS <b>AI</b></span><span class="private-tag">● PRIVATE ASSISTANT</span><button class="avatar" title="Your workspace">A</button></header>
+      <section class="welcome" id="welcome">
+        <div class="orb"><span>✧</span></div>
+        <p class="eyebrow">YOUR PERSONAL AI WORKSPACE</p>
+        <h1>Think bigger.<br><span>Get things done.</span></h1>
+        <p class="intro">I'm NEXUS, your AI assistant. Ask me anything, explore an idea, or work through a task together.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Help me research a topic and summarise the key findings."><b>⌕</b><span><strong>Research a topic</strong><small>Find clarity and key insights</small></span>↗</button>
+          <button class="suggestion" data-prompt="Help me plan and organise my week."><b>▦</b><span><strong>Plan my week</strong><small>Turn goals into a clear plan</small></span>↗</button>
+          <button class="suggestion" data-prompt="Explain a difficult concept in simple terms."><b>✳</b><span><strong>Learn something</strong><small>Make complex ideas simple</small></span>↗</button>
+          <button class="suggestion" data-prompt="Help me brainstorm a new business idea."><b>◇</b><span><strong>Brainstorm ideas</strong><small>Explore what's possible</small></span>↗</button>
+        </div>
+      </section>
+      <section class="conversation hidden" id="conversation" aria-live="polite"></section>
+      <form class="composer" id="chat-form">
+        <textarea id="message" rows="1" placeholder="Message NEXUS AI..." aria-label="Message NEXUS AI"></textarea>
+        <div class="composer-footer"><span>AI can make mistakes. Review important information.</span><button id="send" type="submit" aria-label="Send message">↑</button></div>
+      </form>
+      <p class="footnote">NEXUS AI · Built for your ideas and ambitions</p>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
