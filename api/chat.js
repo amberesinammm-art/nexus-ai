@@ -25,6 +25,7 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         model: process.env.OPENAI_MODEL || "gpt-6.2-sol",
+        tools: [{ type: "web_search" }],
         instructions: "You are NEXUS AI, a capable, clear, practical personal AI assistant. Help the user think, research, plan, and solve problems. Be honest about uncertainty and never claim to have taken an action you have not taken. Ask for approval before consequential external actions.",
         input: message,
         max_output_tokens: 1200
